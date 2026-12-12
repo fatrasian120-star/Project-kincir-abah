@@ -1,0 +1,41 @@
+[01] ~5 dtk  -> simpan sebagai suara/01.wav
+Aku memasang pelek sepeda bekas di kincir kayu, di hutan bekas sarang harimau.
+
+[02] ~3 dtk  -> simpan sebagai suara/02.wav
+Namaku Abah Sarnuh, petani di Caringin, Sukabumi.
+
+[03] ~6 dtk  -> simpan sebagai suara/03.wav
+Menyambung listrik PLN ke rumahku butuh 11,2 juta rupiah, hanya untuk kabel sepanjang 3.200 meter.
+
+[04] ~4 dtk  -> simpan sebagai suara/04.wav
+Kang Ujang, tetanggaku, tertawa lepas. Kincir kayu mau nyalain lampu? Mimpi!
+
+[05] ~6 dtk  -> simpan sebagai suara/05.wav
+Aku tidak membantah. Aku cuma menyusun bambu dan pipa paralon untuk mengarahkan air ke kincirku.
+
+[06] ~4 dtk  -> simpan sebagai suara/06.wav
+Tahun 2007 aku mulai membangun. Orang-orang lewat sambil menggeleng.
+
+[07] ~5 dtk  -> simpan sebagai suara/07.wav
+Kincirku berputar, tapi lampunya belum menyala, dan Kang Ujang tertawa makin KERAS.
+
+[08] ~2 dtk  -> simpan sebagai suara/08.wav
+Aku menyetelnya lagi, dan lagi.
+
+[09] ~5 dtk  -> simpan sebagai suara/09.wav
+Kamu tahu dinamo lampu sepeda? Makin cepat roda diputar, makin terang lampunya.
+
+[10] ~6 dtk  -> simpan sebagai suara/10.wav
+Kincirku sama saja. Air memutar kincir, pelek memutar dinamo, dan dinamo mengubah putaran jadi listrik.
+
+[11] ~2 dtk  -> simpan sebagai suara/11.wav
+Modalku cuma 3,2 juta rupiah.
+
+[12] ~4 dtk  -> simpan sebagai suara/12.wav
+Malam itu sekitar 70 lampu di sepuluh rumah menyala,
+
+[13] ~3 dtk  -> simpan sebagai suara/13.wav
+dan Kang Ujang berdiri diam di bawahnya.
+
+[14] ~3 dtk  -> simpan sebagai suara/14.wav
+Hampir 19 tahun kemudian, kincir itu masih berputar.

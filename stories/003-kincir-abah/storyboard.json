@@ -1,0 +1,1555 @@
+{
+  "tts": "none",
+  "suara": "id-ID-ArdiNeural",
+  "bahasa": "id",
+  "musik": true,
+  "musik_bpm": 88,
+  "musik_vol": 0.4,
+  "tokoh": {
+    "hero": {
+      "kulit": "#c89868",
+      "warna": "#d9d0b8",
+      "celana": "#3a2f26",
+      "rambut": "#e6e6e6",
+      "gayaRambut": "rapi",
+      "topi": "peci",
+      "jenggot": true,
+      "kumis": true,
+      "lengan": "panjang"
+    },
+    "pengejek": {
+      "kulit": "#d49a6c",
+      "warna": "#e08a2e",
+      "celana": "#2c3e50",
+      "rambut": "#222222",
+      "topi": "topi",
+      "warna_topi": "#2b2d42",
+      "kumis": true,
+      "lengan": "pendek"
+    },
+    "warga1": {
+      "kulit": "#e0a878",
+      "warna": "#d9577a",
+      "celana": "#3a2f40",
+      "rambut": "#222222",
+      "topi": "kerudung",
+      "warna_topi": "#3f9c6a",
+      "sarung": "coklat",
+      "lengan": "panjang"
+    },
+    "warga2": {
+      "kulit": "#c98d5e",
+      "warna": "#4a6fa5",
+      "celana": "#3d3a45",
+      "rambut": "#1b1b1b",
+      "gayaRambut": "pendek",
+      "topi": "caping",
+      "kemeja": "kotak",
+      "kumis": true,
+      "lengan": "pendek"
+    }
+  },
+  "scenes": [
+    {
+      "narasi": "Aku memasang pelek sepeda bekas di kincir kayu, di hutan bekas sarang harimau.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              3.2,
+              1.6,
+              1.8
+            ],
+            "target": [
+              0.45,
+              1.25,
+              -1.6
+            ],
+            "fov": 44,
+            "aper": 0.45
+          },
+          {
+            "t": 0.55,
+            "pos": [
+              2.9,
+              1.55,
+              1.0
+            ],
+            "target": [
+              0.5,
+              1.3,
+              -1.7
+            ],
+            "fov": 40,
+            "aper": 0.4
+          },
+          {
+            "t": 1,
+            "pos": [
+              2.3,
+              1.6,
+              0.7
+            ],
+            "target": [
+              0.5,
+              1.3,
+              -1.8
+            ],
+            "fov": 38,
+            "aper": 0.35
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.64,
+          "aksi": "pasang",
+          "hadap": 1,
+          "z": -1.28,
+          "yaw": 2.7,
+          "noleh": {
+            "mulai": 0.0
+          }
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "kincir",
+          "rakit": 0.2,
+          "rakitAkhir": 1,
+          "kecepatan": 0,
+          "pelek": {
+            "mulai": 0.3,
+            "akhir": 0.62
+          }
+        },
+        {
+          "jenis": "aliran"
+        }
+      ],
+      "kartu": [],
+      "durasi": 4.835,
+      "kt": [
+        0.05,
+        0.28,
+        0.81,
+        1.03,
+        1.59,
+        1.9,
+        1.93,
+        2.24,
+        2.93,
+        3.18,
+        3.48,
+        3.738,
+        4.052
+      ],
+      "ke": [
+        0.28,
+        0.81,
+        1.03,
+        1.59,
+        1.9,
+        1.93,
+        2.24,
+        2.62,
+        3.18,
+        3.48,
+        3.738,
+        4.052,
+        4.5
+      ]
+    },
+    {
+      "narasi": "Namaku Abah Sarnuh, petani di Caringin, Sukabumi.",
+      "set": "sungai",
+      "kamera": {
+        "orbit": {
+          "c": [
+            0,
+            0,
+            -1
+          ],
+          "r": 5.2,
+          "h": 1.55,
+          "a0": 158,
+          "a1": 205,
+          "t0": [
+            -0.25,
+            1.3,
+            0
+          ],
+          "t1": [
+            0.1,
+            1.45,
+            -1.5
+          ],
+          "fov": 42,
+          "aper": 0.55
+        }
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.4,
+          "aksi": "salam",
+          "hadap": 1,
+          "z": 0
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 0
+        },
+        {
+          "jenis": "aliran"
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "ABAH SARNUH",
+          "warna": "kuning",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.215,
+          "pada": "Abah"
+        },
+        {
+          "jenis": "chip",
+          "teks": "Caringin, Sukabumi",
+          "warna": "hijau",
+          "x": 0.5,
+          "y": 0.15,
+          "mulai": 0.637,
+          "pada": "Caringin,"
+        }
+      ],
+      "durasi": 3.885,
+      "kt": [
+        0.335,
+        0.955,
+        1.295,
+        2.065,
+        2.555,
+        2.595,
+        3.097
+      ],
+      "ke": [
+        0.955,
+        1.295,
+        1.735,
+        2.555,
+        2.595,
+        3.097,
+        3.655
+      ]
+    },
+    {
+      "narasi": "Menyambung listrik PLN ke rumahku butuh 11,2 juta rupiah, hanya untuk kabel sepanjang 3.200 meter.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -1.2,
+              1.7,
+              -5.2
+            ],
+            "target": [
+              0.3,
+              3.6,
+              12
+            ],
+            "fov": 50,
+            "aper": 0.3
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.5,
+              1.8,
+              -3.6
+            ],
+            "target": [
+              0.3,
+              3.8,
+              12
+            ],
+            "fov": 48,
+            "aper": 0.3
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.38,
+          "aksi": "pikir",
+          "hadap": -1,
+          "z": 0,
+          "yaw": 3.14
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "petang",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 0
+        },
+        {
+          "jenis": "aliran"
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "KABEL 3.200 METER",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.085,
+          "mulai": 0.767,
+          "pada": "3.200"
+        },
+        {
+          "jenis": "starburst",
+          "teks": "Rp 11,2 JUTA",
+          "sub": "sambung PLN",
+          "x": 0.5,
+          "y": 0.27,
+          "mulai": 0.3,
+          "rot": -5,
+          "pada": "11,2"
+        }
+      ],
+      "durasi": 7.365,
+      "kt": [
+        0.23,
+        0.74,
+        1.0,
+        1.5,
+        1.54,
+        1.99,
+        2.33,
+        3.42,
+        3.73,
+        4.49,
+        4.84,
+        4.99,
+        5.42,
+        5.772,
+        6.84
+      ],
+      "ke": [
+        0.74,
+        1.0,
+        1.5,
+        1.54,
+        1.99,
+        2.33,
+        3.42,
+        3.73,
+        4.11,
+        4.84,
+        4.99,
+        5.42,
+        5.772,
+        6.84,
+        7.09
+      ]
+    },
+    {
+      "narasi": "Kang Ujang, tetanggaku, tertawa lepas. \"Kincir kayu mau nyalain lampu? Mimpi!\"",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.2,
+              1.3,
+              4.4
+            ],
+            "target": [
+              -0.15,
+              1.85,
+              0
+            ],
+            "fov": 40,
+            "aper": 0.6
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.1,
+              1.3,
+              4.0
+            ],
+            "target": [
+              -0.1,
+              1.9,
+              0
+            ],
+            "fov": 38,
+            "aper": 0.7
+          }
+        ]
+      },
+      "fokus": "pengejek",
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.24,
+          "aksi": "diam",
+          "hadap": 1,
+          "z": 0.1
+        },
+        {
+          "id": "pengejek",
+          "x": 0.55,
+          "aksi": "tertawa",
+          "hadap": -1,
+          "z": 0.2
+        }
+      ],
+      "bubble": {
+        "oleh": "pengejek",
+        "teks": "Kincir kayu mau nyalain lampu? Mimpi!",
+        "mulai": 0.552,
+        "pada": "Kincir"
+      },
+      "dunia": "sungai",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 0
+        }
+      ],
+      "kartu": [],
+      "durasi": 7.82,
+      "kt": [
+        0.275,
+        0.525,
+        1.465,
+        2.665,
+        3.515,
+        4.435,
+        4.925,
+        5.255,
+        5.555,
+        6.025,
+        6.595
+      ],
+      "ke": [
+        0.525,
+        0.785,
+        2.665,
+        3.515,
+        4.085,
+        4.925,
+        5.255,
+        5.555,
+        6.025,
+        6.385,
+        7.595
+      ]
+    },
+    {
+      "narasi": "Aku tidak membantah. Aku cuma menyusun bambu dan pipa paralon untuk mengarahkan air ke kincirku.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              2.4,
+              1.1,
+              3.6
+            ],
+            "target": [
+              0.3,
+              1.3,
+              -2.0
+            ],
+            "fov": 42,
+            "aper": 0.6
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.6,
+              1.3,
+              3.1
+            ],
+            "target": [
+              0.3,
+              1.4,
+              -2.0
+            ],
+            "fov": 42,
+            "aper": 0.6
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.78,
+          "aksi": "jalan",
+          "jalan_ke": 0.32,
+          "hadap": -1,
+          "z": 0.5,
+          "lama": 0.8
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "kincir",
+          "rakit": 0.05,
+          "rakitAkhir": 1,
+          "kecepatan": 0
+        },
+        {
+          "jenis": "aliran"
+        }
+      ],
+      "kartu": [],
+      "durasi": 7.4,
+      "kt": [
+        0.225,
+        0.593,
+        0.961,
+        2.015,
+        2.345,
+        2.685,
+        3.295,
+        3.585,
+        3.735,
+        4.235,
+        4.735,
+        5.075,
+        5.712,
+        5.945,
+        6.625
+      ],
+      "ke": [
+        0.593,
+        0.961,
+        1.485,
+        2.345,
+        2.685,
+        3.295,
+        3.585,
+        3.735,
+        4.235,
+        4.735,
+        5.075,
+        5.712,
+        5.945,
+        6.125,
+        7.155
+      ]
+    },
+    {
+      "narasi": "Tahun 2007 aku mulai membangun. Orang-orang lewat sambil menggeleng.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -3.6,
+              1.5,
+              -4.4
+            ],
+            "target": [
+              -0.6,
+              1.35,
+              0.8
+            ],
+            "fov": 44,
+            "aper": 0.45
+          },
+          {
+            "t": 1,
+            "pos": [
+              -2.6,
+              1.55,
+              -4.0
+            ],
+            "target": [
+              -0.6,
+              1.35,
+              0.9
+            ],
+            "fov": 42,
+            "aper": 0.45
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.26,
+          "aksi": "jongkok_diam",
+          "hadap": -1,
+          "z": -0.5,
+          "yaw": 3.14
+        },
+        {
+          "id": "warga1",
+          "x": 1.0,
+          "z": 1.2,
+          "aksi": "jalan",
+          "jalan_ke": 0.05,
+          "lama": 0.9,
+          "hadap": -1,
+          "noleh": {
+            "mulai": 0.35
+          }
+        },
+        {
+          "id": "warga2",
+          "x": 1.2,
+          "z": 1.5,
+          "aksi": "jalan",
+          "jalan_ke": 0.22,
+          "lama": 0.9,
+          "hadap": -1,
+          "noleh": {
+            "mulai": 0.5
+          }
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 0
+        },
+        {
+          "jenis": "aliran"
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "TAHUN 2007",
+          "warna": "kuning",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.084,
+          "pada": "2007"
+        }
+      ],
+      "durasi": 5.16,
+      "kt": [
+        0.245,
+        0.555,
+        1.455,
+        1.745,
+        2.141,
+        3.075,
+        3.72,
+        4.069,
+        4.485
+      ],
+      "ke": [
+        0.555,
+        1.455,
+        1.745,
+        2.141,
+        2.615,
+        3.72,
+        4.069,
+        4.485,
+        4.915
+      ]
+    },
+    {
+      "narasi": "Kincirku berputar, tapi lampunya belum menyala, dan Kang Ujang tertawa makin KERAS.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.2,
+              1.55,
+              4.8
+            ],
+            "target": [
+              0.0,
+              1.6,
+              -1.0
+            ],
+            "fov": 44,
+            "aper": 0.6
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.2,
+              1.5,
+              4.3
+            ],
+            "target": [
+              0.0,
+              1.6,
+              -1.0
+            ],
+            "fov": 42,
+            "aper": 0.6
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.27,
+          "aksi": "pikir",
+          "hadap": 1,
+          "z": 0.2
+        },
+        {
+          "id": "pengejek",
+          "x": 0.62,
+          "aksi": "tertawa",
+          "hadap": -1,
+          "z": 0.3,
+          "label": "Kang Ujang"
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "petang",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.15,
+          "mulai": 0
+        },
+        {
+          "jenis": "aliran"
+        },
+        {
+          "jenis": "lampu",
+          "rumah": [
+            0
+          ],
+          "tiang": true,
+          "nyala": 0.14,
+          "kedip": 1,
+          "statis": true,
+          "halo": 0.4
+        }
+      ],
+      "kartu": [],
+      "durasi": 5.98,
+      "kt": [
+        0.245,
+        0.855,
+        1.655,
+        2.025,
+        2.375,
+        2.721,
+        3.475,
+        3.695,
+        4.115,
+        4.685,
+        5.175,
+        5.525
+      ],
+      "ke": [
+        0.855,
+        1.325,
+        2.025,
+        2.375,
+        2.721,
+        3.165,
+        3.695,
+        4.115,
+        4.555,
+        5.175,
+        5.525,
+        5.785
+      ]
+    },
+    {
+      "narasi": "Aku menyetelnya lagi, dan lagi.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -4.2,
+              1.5,
+              -1.0
+            ],
+            "target": [
+              -1.3,
+              1.15,
+              -1.7
+            ],
+            "fov": 38,
+            "aper": 0.4
+          },
+          {
+            "t": 1,
+            "pos": [
+              -3.6,
+              1.4,
+              -0.4
+            ],
+            "target": [
+              -1.3,
+              1.15,
+              -1.7
+            ],
+            "fov": 36,
+            "aper": 0.35
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.05,
+          "aksi": "pasang",
+          "hadap": 1,
+          "z": -1.3,
+          "yaw": 3.14
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "petang",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.15,
+          "mulai": 0
+        },
+        {
+          "jenis": "aliran"
+        },
+        {
+          "jenis": "lampu",
+          "rumah": [
+            0
+          ],
+          "tiang": true,
+          "nyala": 0.2,
+          "kedip": 1,
+          "statis": true,
+          "halo": 0.4
+        }
+      ],
+      "kartu": [],
+      "durasi": 2.855,
+      "kt": [
+        0.195,
+        0.587,
+        1.375,
+        1.875,
+        2.163
+      ],
+      "ke": [
+        0.587,
+        1.375,
+        1.705,
+        2.163,
+        2.665
+      ]
+    },
+    {
+      "narasi": "Kamu tahu dinamo lampu sepeda? Makin cepat roda diputar, makin terang lampunya.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.2,
+              1.4,
+              4.6
+            ],
+            "target": [
+              0.1,
+              1.2,
+              -1.2
+            ],
+            "fov": 42,
+            "aper": 0.7
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.3,
+              1.45,
+              4.2
+            ],
+            "target": [
+              0.1,
+              1.3,
+              -1.2
+            ],
+            "fov": 40,
+            "aper": 0.7
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.28,
+          "aksi": "bicara",
+          "hadap": 1,
+          "z": 0.4
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "petang",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.15,
+          "mulai": 0
+        },
+        {
+          "jenis": "aliran"
+        },
+        {
+          "jenis": "lampu",
+          "rumah": [
+            0
+          ],
+          "tiang": true,
+          "mulai": 0.25,
+          "naik": 0.55,
+          "selang": 0
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "catatan",
+          "judul": "Dinamo sepeda",
+          "langkah": [
+            {
+              "ikon": "roda",
+              "teks": "Roda berputar"
+            },
+            {
+              "ikon": "dinamo",
+              "teks": "Dinamo"
+            },
+            {
+              "ikon": "lampu",
+              "teks": "Lampu menyala"
+            }
+          ],
+          "kaki": "makin cepat, makin terang",
+          "mulai": 0.22,
+          "durasiAnim": 2.8,
+          "tahan": 1.2,
+          "y": 0.3,
+          "skala": 0.62,
+          "x": 0.73
+        }
+      ],
+      "durasi": 4.98,
+      "kt": [
+        0.19,
+        0.44,
+        0.71,
+        1.11,
+        1.294,
+        2.01,
+        2.38,
+        2.728,
+        3.12,
+        3.64,
+        3.99,
+        4.26
+      ],
+      "ke": [
+        0.44,
+        0.71,
+        1.11,
+        1.294,
+        1.65,
+        2.38,
+        2.728,
+        3.12,
+        3.64,
+        3.99,
+        4.26,
+        4.83
+      ]
+    },
+    {
+      "narasi": "Kincirku sama saja. Air memutar kincir, pelek memutar dinamo, dan dinamo mengubah putaran jadi listrik.",
+      "set": "sungai",
+      "kamera": {
+        "orbit": {
+          "c": [
+            0.6,
+            1.3,
+            -2.6
+          ],
+          "r": 4.4,
+          "h": 1.7,
+          "a0": 152,
+          "a1": 222,
+          "t0": [
+            0.6,
+            1.35,
+            -2.6
+          ],
+          "t1": [
+            -0.3,
+            1.4,
+            -2.2
+          ],
+          "fov": 44,
+          "aper": 0.55
+        }
+      },
+      "aktor": [],
+      "dunia": "sungai",
+      "waktu": "petang",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.3,
+          "mulai": 0,
+          "air": true
+        },
+        {
+          "jenis": "aliran"
+        },
+        {
+          "jenis": "lampu",
+          "rumah": [
+            0
+          ],
+          "tiang": true,
+          "mulai": 0.82,
+          "naik": 0.1,
+          "selang": 0
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "catatan",
+          "judul": "Cara kerja kincir",
+          "langkah": [
+            {
+              "ikon": "air",
+              "teks": "Air mengalir"
+            },
+            {
+              "ikon": "kincir",
+              "teks": "Kincir berputar"
+            },
+            {
+              "ikon": "dinamo",
+              "teks": "Dinamo"
+            },
+            {
+              "ikon": "lampu",
+              "teks": "Listrik"
+            }
+          ],
+          "kaki": "tanpa bahan bakar",
+          "mulai": 0.04,
+          "durasiAnim": 3.8,
+          "tahan": 1.2,
+          "y": 0.28,
+          "skala": 0.6,
+          "x": 0.73
+        }
+      ],
+      "durasi": 6.955,
+      "kt": [
+        0.15,
+        0.63,
+        1.16,
+        1.83,
+        2.1,
+        2.71,
+        3.2,
+        3.59,
+        4.01,
+        4.69,
+        4.9,
+        5.25,
+        5.82,
+        6.12,
+        6.44
+      ],
+      "ke": [
+        0.63,
+        1.16,
+        1.49,
+        2.1,
+        2.71,
+        3.05,
+        3.59,
+        4.01,
+        4.57,
+        4.9,
+        5.25,
+        5.82,
+        6.12,
+        6.44,
+        6.81
+      ]
+    },
+    {
+      "narasi": "Modalku cuma 3,2 juta rupiah.",
+      "set": "sungai",
+      "kamera": {
+        "orbit": {
+          "c": [
+            0,
+            0,
+            -1
+          ],
+          "r": 5.0,
+          "h": 1.75,
+          "a0": 170,
+          "a1": 196,
+          "t0": [
+            -0.1,
+            1.8,
+            0
+          ],
+          "t1": [
+            0.1,
+            1.8,
+            -1.8
+          ],
+          "fov": 42,
+          "aper": 0.5
+        }
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.4,
+          "aksi": "senang",
+          "hadap": 1,
+          "z": 0
+        }
+      ],
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.3,
+          "mulai": 0
+        },
+        {
+          "jenis": "aliran"
+        },
+        {
+          "jenis": "lampu",
+          "rumah": [
+            0
+          ],
+          "tiang": true,
+          "nyala": 1,
+          "statis": true,
+          "halo": 0.6
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "senja",
+      "kartu": [
+        {
+          "jenis": "vs",
+          "kiri": {
+            "judul": "Sambung PLN",
+            "sub": "Rp 11,2 juta",
+            "ikon": "kabel",
+            "tanda": "silang"
+          },
+          "kanan": {
+            "judul": "Kincir Abah",
+            "sub": "Rp 3,2 juta",
+            "ikon": "kincir",
+            "tanda": "cek"
+          },
+          "mulai": 0.317,
+          "y": 0.2,
+          "skala": 0.82,
+          "pada": "3,2"
+        }
+      ],
+      "durasi": 2.73,
+      "kt": [
+        0.145,
+        0.6,
+        0.985,
+        1.835,
+        2.165
+      ],
+      "ke": [
+        0.6,
+        0.985,
+        1.835,
+        2.165,
+        2.555
+      ]
+    },
+    {
+      "narasi": "Malam itu sekitar 70 lampu di sepuluh rumah menyala,",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              5.0,
+              2.6,
+              -8.6
+            ],
+            "target": [
+              -3,
+              3.6,
+              14
+            ],
+            "fov": 52,
+            "aper": 0.25
+          },
+          {
+            "t": 1,
+            "pos": [
+              1.5,
+              3.2,
+              -6.8
+            ],
+            "target": [
+              -3,
+              3.6,
+              14
+            ],
+            "fov": 52,
+            "aper": 0.25
+          }
+        ]
+      },
+      "aktor": [],
+      "dunia": "sungai",
+      "waktu": "malam",
+      "bloom": 0.65,
+      "rays": 0,
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.3,
+          "mulai": 0
+        },
+        {
+          "jenis": "aliran"
+        },
+        {
+          "jenis": "lampu",
+          "tiang": true,
+          "mulai": 0.0,
+          "selang": 0.42,
+          "naik": 0.06,
+          "kedip": 0.25
+        },
+        {
+          "jenis": "kunang",
+          "pusat": [
+            0,
+            1.2,
+            0
+          ],
+          "radius": [
+            7,
+            1.5,
+            3
+          ],
+          "jumlah": 30
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "starburst",
+          "teks": "70 LAMPU",
+          "sub": "10 rumah menyala",
+          "x": 0.5,
+          "y": 0.2,
+          "mulai": 0.274,
+          "rot": -5,
+          "pada": "70"
+        }
+      ],
+      "durasi": 3.67,
+      "kt": [
+        0.175,
+        0.475,
+        0.845,
+        1.125,
+        1.945,
+        2.175,
+        2.425,
+        2.845,
+        3.015
+      ],
+      "ke": [
+        0.475,
+        0.845,
+        1.125,
+        1.945,
+        2.175,
+        2.425,
+        2.845,
+        3.015,
+        3.515
+      ]
+    },
+    {
+      "narasi": "dan Kang Ujang berdiri diam di bawahnya.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              1.5,
+              4.3
+            ],
+            "target": [
+              0.15,
+              1.65,
+              0
+            ],
+            "fov": 40,
+            "aper": 0.7
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.15,
+              1.5,
+              3.8
+            ],
+            "target": [
+              0.1,
+              1.8,
+              0
+            ],
+            "fov": 36,
+            "aper": 0.8
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.3,
+          "aksi": "senang",
+          "hadap": 1,
+          "z": -0.2
+        },
+        {
+          "id": "pengejek",
+          "x": 0.64,
+          "aksi": "kaget",
+          "aksi_akhir": "diam",
+          "ganti": 0.55,
+          "hadap": -1,
+          "z": 0.2,
+          "label": "Kang Ujang"
+        }
+      ],
+      "dunia": "sungai",
+      "waktu": "lampu",
+      "bloom": 0.55,
+      "rays": 0,
+      "fokus": "pengejek",
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.3,
+          "mulai": 0
+        },
+        {
+          "jenis": "lampu",
+          "rumah": [
+            0
+          ],
+          "tiang": true,
+          "statis": true,
+          "halo": 0.8,
+          "bohlam": [
+            [
+              0.2,
+              2.7,
+              0.1
+            ]
+          ]
+        },
+        {
+          "jenis": "kunang",
+          "pusat": [
+            0,
+            1.3,
+            -0.3
+          ],
+          "radius": [
+            3,
+            1.0,
+            2
+          ],
+          "jumlah": 14
+        }
+      ],
+      "kartu": [],
+      "durasi": 2.74,
+      "kt": [
+        0.155,
+        0.365,
+        0.571,
+        0.995,
+        1.375,
+        1.875,
+        2.045
+      ],
+      "ke": [
+        0.365,
+        0.571,
+        0.995,
+        1.375,
+        1.875,
+        2.045,
+        2.535
+      ]
+    },
+    {
+      "narasi": "Hampir 19 tahun kemudian, kincir itu masih berputar.",
+      "set": "sungai",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              4.5,
+              2.4,
+              -9.5
+            ],
+            "target": [
+              -1.5,
+              2.8,
+              0
+            ],
+            "fov": 48,
+            "aper": 0.3
+          },
+          {
+            "t": 1,
+            "pos": [
+              1.0,
+              2.6,
+              -9.0
+            ],
+            "target": [
+              -1.5,
+              2.8,
+              0
+            ],
+            "fov": 48,
+            "aper": 0.3
+          }
+        ]
+      },
+      "aktor": [],
+      "efek": "",
+      "dunia": "sungai",
+      "waktu": "malam",
+      "bloom": 0.65,
+      "rays": 0,
+      "props": [
+        {
+          "jenis": "kincir",
+          "kecepatan": 1.3,
+          "mulai": 0
+        },
+        {
+          "jenis": "aliran"
+        },
+        {
+          "jenis": "lampu",
+          "tiang": true,
+          "statis": true
+        },
+        {
+          "jenis": "kunang",
+          "pusat": [
+            0,
+            1.2,
+            0
+          ],
+          "radius": [
+            7,
+            1.5,
+            3
+          ],
+          "jumlah": 30
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "starburst",
+          "teks": "19 TAHUN",
+          "sub": "masih berputar",
+          "x": 0.5,
+          "y": 0.22,
+          "mulai": 0.082,
+          "rot": -5,
+          "pada": "19"
+        }
+      ],
+      "durasi": 4.312,
+      "kt": [
+        0.205,
+        0.475,
+        1.195,
+        1.475,
+        2.255,
+        2.635,
+        3.045,
+        3.455
+      ],
+      "ke": [
+        0.475,
+        1.195,
+        1.475,
+        2.075,
+        2.635,
+        3.045,
+        3.455,
+        4.065
+      ]
+    }
+  ],
+  "voice": "suara/voice.mp3"
+}
